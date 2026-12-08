@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+
+# Testing and linting
+.pytest_cache/
+.ruff_cache/
+
+# Environment variables
+.env
+
+# Raw and generated datasets
+data/raw/*
+data/interim/*
+data/processed/*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Experiment tracking
+mlruns/
+
+# IDE
+.vscode/
