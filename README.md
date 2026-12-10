@@ -82,6 +82,28 @@ Since the dataset is synthetic, experimental results will be interpreted within 
 
 Raw datasets will not be committed to this repository.
 
+## Data ingestion and validation
+
+The `fraud_detection.data` package currently provides a reusable CSV loader
+and a PaySim-specific validation report. The loader preserves `nameOrig` and
+`nameDest` as strings; validation checks the expected schema and reports data
+quality findings without changing or removing rows.
+
+See the [data ingestion and validation guide](docs/data-ingestion-validation.md)
+for setup, usage examples, validation rules, and report interpretation.
+
+## Development checks
+
+Install the locked development environment and run the checks with `uv`:
+
+```bash
+uv sync --locked --group dev
+uv run --locked pytest
+uv run --locked ruff check .
+```
+
+GitHub Actions runs the same test and lint checks for pushes and pull requests.
+
 ## Planned Development Milestones
 
 - [ ] Project foundation and engineering setup
